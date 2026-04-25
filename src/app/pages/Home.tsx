@@ -1,4 +1,4 @@
-import { type FormEvent, useState } from 'react';
+import React, { type FormEvent, useState } from 'react';
 import { ArrowRight, CheckCircle2, Leaf, MessageCircle, PackageCheck, Play, ShieldCheck, Sparkles } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 import { ProductCard } from '../components/ProductCard';
@@ -202,7 +202,7 @@ export function Home() {
               For distributor interest, retail placement, launch enquiries, or brand collaborations.
             </p>
             <MarketingButton
-              href="https://wa.me/919876543210"
+              href="https://wa.me/910000000000"
               className="mt-7 px-6"
             >
               <MessageCircle size={18} className="mr-2" />
@@ -210,7 +210,7 @@ export function Home() {
             </MarketingButton>
             <div className="mt-8 space-y-4 text-sm leading-6 text-brand-body">
               <p><strong className="text-brand-ink">Email:</strong> info@freshbite.com</p>
-              <p><strong className="text-brand-ink">Phone:</strong> +91 98765 43210</p>
+              <p><strong className="text-brand-ink">Phone:</strong> +91 00000 00000</p>
               <p><strong className="text-brand-ink">Location:</strong> Mumbai, Maharashtra, India</p>
             </div>
           </div>

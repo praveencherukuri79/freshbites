@@ -108,7 +108,7 @@ export function Contact() {
 
           <div className="shadow-brand-dark-panel rounded-[32px] bg-brand-ink p-6 text-white lg:p-8">
             <MarketingButton
-              href="https://wa.me/919876543210"
+              href="https://wa.me/910000000000"
               className="mb-8 px-6"
             >
               <MessageCircle size={18} className="mr-2" />
@@ -123,8 +123,8 @@ export function Contact() {
 
             <div>
               <h3 className="mb-3 flex items-center gap-2 font-['Manrope'] text-xs font-extrabold uppercase tracking-[0.22em] text-brand-gold"><Phone size={16} /> Phone</h3>
-              <p className="text-white/70">+91 98765 43210</p>
-              <p className="text-white/70">+91 98765 43211</p>
+              <p className="text-white/70">+91 00000 00000</p>
+              <p className="text-white/70">+91 00000 00001</p>
             </div>
 
             <div>

@@ -1,3 +1,4 @@
+import React from 'react';
 import { Leaf, PackageCheck, Sparkles } from 'lucide-react';
 import { FeatureCard } from '../components/FeatureCard';
 import { PageHero } from '../components/marketing/PageHero';

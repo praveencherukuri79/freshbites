@@ -1,3 +1,4 @@
+import React from 'react';
 import { Play } from 'lucide-react';
 import { VideoCard } from '../components/VideoCard';
 import { MarketingButton } from '../components/marketing/MarketingButton';

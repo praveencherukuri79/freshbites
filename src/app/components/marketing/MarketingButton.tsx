@@ -1,4 +1,4 @@
-import { type ComponentPropsWithoutRef, type ReactNode } from 'react';
+import React, { type ComponentPropsWithoutRef, type ReactNode } from 'react';
 import { Link, type LinkProps } from 'react-router';
 
 type ButtonVariant = 'primary' | 'dark' | 'outline';

@@ -1,3 +1,4 @@
+import React from 'react';
 import { useParams, Link, useNavigate } from 'react-router';
 import { products } from '../data/products';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';

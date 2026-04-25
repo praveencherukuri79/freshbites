@@ -1,3 +1,4 @@
+import React from 'react';
 import { Link } from 'react-router';
 import { ImageWithFallback } from './figma/ImageWithFallback';
 import { FlavorChip, LaunchBadge } from './marketing/ProductLabels';

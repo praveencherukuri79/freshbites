@@ -1,3 +1,5 @@
+import React from 'react';
+
 interface LaunchBadgeProps {
   isLaunched: boolean;
   className?: string;

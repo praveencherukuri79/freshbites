@@ -1,3 +1,4 @@
+import React from 'react';
 import { Link } from 'react-router';
 import { Facebook, Instagram, Leaf, Youtube } from 'lucide-react';
 
@@ -65,7 +66,7 @@ export function Footer() {
               <p>Mumbai, Maharashtra</p>
               <p>India</p>
               <a href="mailto:info@freshbite.com" className="block transition-colors hover:text-white">info@freshbite.com</a>
-              <a href="tel:+919876543210" className="block transition-colors hover:text-white">+91 98765 43210</a>
+              <a href="tel:+910000000000" className="block transition-colors hover:text-white">+91 00000 00000</a>
             </div>
           </div>
         </div>
