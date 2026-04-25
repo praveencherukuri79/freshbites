@@ -1,0 +1,15 @@
+interface PageHeroProps {
+  eyebrow: string;
+  title: string;
+  description: string;
+}
+
+export function PageHero({ eyebrow, title, description }: PageHeroProps) {
+  return (
+    <section className="px-4 py-14 text-center sm:px-6 lg:px-12 lg:py-24">
+      <p className="section-eyebrow">{eyebrow}</p>
+      <h1 className="page-title">{title}</h1>
+      <p className="lead-copy">{description}</p>
+    </section>
+  );
+}
